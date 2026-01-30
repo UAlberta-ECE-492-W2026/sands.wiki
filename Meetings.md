@@ -12,3 +12,13 @@
 * Consider setting up periodic client meetings
 * Confirmed that each member has implemented foundational algorithms at software level
 * PRD is 60% completed
+
+## 1/30/2026
+* Set up IAM for each team member
+* Aidan presented how to launch AWS EC2 instances and SSH into the VM
+* AWS billing overview
+* Noah: Installed Vivado and plans to implement FM index
+* Alastair: Read AWS F2 [documentation](https://awsdocs-fpga-f2.readthedocs-hosted.com/latest/index.html) and do minimal project as suggested in documentation
+* Aidan: Document AWS processes (EC2), look into SAM and BAM file formats
+* Jack: Initial setup of PDD
+* Initialized project management flow using GitHub issues/roadmap
